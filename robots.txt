@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aravind-mobiles-raichur.vercel.app/sitemap.xml

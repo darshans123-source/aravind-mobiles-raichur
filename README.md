@@ -4,7 +4,7 @@ Premium mobile-first website for **Aravind Mobiles**, a mobile repair and access
 
 ## Live
 
-Deployed on Vercel (link added after deployment).
+**https://aravind-mobiles-raichur.vercel.app/**
 
 ## What this project does
 
